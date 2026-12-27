@@ -1,3 +1,5 @@
+Steam Helper Input Translator
+
 [README.md](https://github.com/user-attachments/files/36903993/README.md)# SHIT — Steam Helper Input Translator
 
 Windows x64 fork of [SISR](https://github.com/Alia5/SISR), based on revision
