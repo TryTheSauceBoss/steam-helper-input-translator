@@ -139,26 +139,6 @@ Steam CEF remote debugging is an inherited SISR requirement. Setup enables its
 marker file when possible; restart Steam afterward. Nothing has been installed
 or changed in Steam or the system drivers on the development machine.
 
-## Build from source
-
-The source package includes this fork, vendored Go dependencies, pinned native
-component source archives, JavaScript lockfiles, and build scripts. The original
-Go import namespace remains `github.com/Alia5/SISR` for compatibility.
-
-In PowerShell, from the extracted SHIT source directory:
-
-```powershell
-.\scripts\Get-BuildTools.ps1
-.\scripts\Build-SHIT.ps1
-```
-
-The first script downloads portable Go 1.27.5, Node 24.23.0, LLVM-MinGW, and
-CMake into a sibling `.build-tools` directory. It does not install them globally.
-The second compiles SDL, builds frontends, compiles SHIT, stages components, and
-writes Windows/source ZIPs to a sibling `release` directory. It never invokes
-product tests or launches SHIT. CMake/compiler build configuration probes still
-occur as part of compilation. Internet access is needed for tools and npm dependencies.
-
 ## License and provenance
 
 GPL-3.0. SISR's full license and original README are preserved as `LICENSE.txt`
